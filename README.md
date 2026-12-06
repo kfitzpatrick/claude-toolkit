@@ -27,6 +27,7 @@ Skills available as `/claude-toolkit:<name>`:
 | `prove` | Challenge recent assertions with evidence |
 | `retro` | Retrospective on tool usage and approval friction |
 | `grill-me` | Stress-test a plan or design with relentless questions |
+| `riff` | Curious thinking-partner mode: riff on ideas, no required output |
 | `find-skills` | Discover and install community skills |
 | `openspec-stale` | Find OpenSpec changes already merged into dev |
 | `openspec-status` | Dashboard of all open OpenSpec changes |

@@ -7,7 +7,7 @@
     {
       "name": "claude-toolkit",
       "source": "./plugin",
-      "description": "Personal dev toolkit — prove, retro, grill-me, find-skills, openspec utilities",
+      "description": "Personal dev toolkit — prove, retro, grill-me, riff, find-skills, openspec utilities",
       "version": "1.0.0"
     }
   ]
